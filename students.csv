@@ -1,0 +1,31 @@
+id,firstName,lastName,email,studentId,major,year,gpa,enrollmentYear,credits
+1,Ava,Nguyen,ava.nguyen@example.edu,S20250001,Computer Science,Sophomore,3.78,2023,45
+2,Liam,Garcia,liam.garcia@example.edu,S20240012,Mechanical Engineering,Junior,3.42,2022,78
+3,Sophia,Patel,sophia.patel@example.edu,S20230023,Biology,Senior,3.91,2021,112
+4,Noah,Smith,noah.smith@example.edu,S20250045,Mathematics,Freshman,3.56,2024,18
+5,Mia,Johnson,mia.johnson@example.edu,S20220034,Psychology,Senior,3.67,2021,110
+6,Oliver,Kim,oliver.kim@example.edu,S20230089,Economics,Junior,3.23,2022,80
+7,Isabella,Martinez,isabella.martinez@example.edu,S20240067,English,Sophomore,3.84,2023,50
+8,Elijah,Brown,elijah.brown@example.edu,S20210011,Physics,Senior,3.35,2020,120
+9,Charlotte,Lopez,charlotte.lopez@example.edu,S20250090,History,Freshman,3.12,2024,20
+10,James,Davis,james.davis@example.edu,S20240078,Chemistry,Junior,3.49,2022,75
+11,Amelia,Wilson,amelia.wilson@example.edu,S20230056,Political Science,Senior,3.72,2021,105
+12,Benjamin,Andersen,ben.andersen@example.edu,S20250077,Computer Science,Freshman,3.95,2024,24
+13,Harper,Wong,harper.wong@example.edu,S20220050,Nursing,Senior,3.60,2021,115
+14,Lucas,Hernandez,lucas.hernandez@example.edu,S20230002,Civil Engineering,Junior,2.98,2022,68
+15,Evelyn,Singh,evelyn.singh@example.edu,S20240029,Art,Sophomore,3.44,2023,48
+16,Henry,Lopez,henry.lopez@example.edu,S20210099,Finance,Senior,3.15,2020,121
+17,Abigail,Carter,abigail.carter@example.edu,S20250018,Philosophy,Freshman,3.29,2024,16
+18,Alexander,Reed,alex.reed@example.edu,S20240085,Computer Science,Junior,3.88,2022,82
+19,Emily,Parker,emily.parker@example.edu,S20230071,Sociology,Senior,3.05,2021,101
+20,Daniel,Murphy,daniel.murphy@example.edu,S20220060,Statistics,Senior,3.66,2021,118
+21,Ella,Baker,ella.baker@example.edu,S20250033,Graphic Design,Freshman,3.40,2024,22
+22,Matthew,Khan,matthew.khan@example.edu,S20240044,Computer Engineering,Sophomore,3.11,2023,46
+23,Scarlett,Murphy,scarlett.murphy@example.edu,S20230015,Music,Junior,3.57,2022,72
+24,Owen,Bell,owen.bell@example.edu,S20210027,Architecture,Senior,2.87,2020,126
+25,Victoria,Reyes,victoria.reyes@example.edu,S20250059,Environmental Science,Freshman,3.71,2024,19
+26,Jackson,Cole,jackson.cole@example.edu,S20240005,Information Systems,Sophomore,3.33,2023,52
+27,Grace,Ortiz,grace.ortiz@example.edu,S20230038,Public Health,Junior,3.80,2022,76
+28,Michael,Ng,michael.ng@example.edu,S20220082,Business Administration,Senior,2.95,2021,116
+29,Zoe,Fischer,zoe.fischer@example.edu,S20250021,Data Science,Freshman,3.98,2024,26
+30,William,Kovacs,will.kovacs@example.edu,S20230047,Law,Junior,3.46,2022,70
